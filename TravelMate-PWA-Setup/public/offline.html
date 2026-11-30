@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#111C32" />
+    <title>TravelMate - Offline</title>
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        margin: 0; min-height: 100vh; display: grid; place-items: center;
+        padding: 24px; background: #f4f7fb; color: #172554;
+        font-family: Arial, sans-serif; text-align: center;
+      }
+      main {
+        width: min(100%, 420px); padding: 36px 28px; background: #fff;
+        border: 1px solid #e2e8f0; border-radius: 20px;
+        box-shadow: 0 18px 50px rgba(15, 23, 42, .08);
+      }
+      .mark {
+        width: 68px; height: 68px; margin: 0 auto 20px; display: grid;
+        place-items: center; border-radius: 20px; background: #e8efff;
+        color: #2457e6; font-size: 30px; font-weight: 800;
+      }
+      h1 { margin: 0 0 10px; font-size: 24px; }
+      p { margin: 0; color: #64748b; line-height: 1.6; }
+      button {
+        margin-top: 24px; padding: 12px 22px; border: 0; border-radius: 10px;
+        background: #17365d; color: white; font-weight: 700; cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="mark">T</div>
+      <h1>You are offline</h1>
+      <p>TravelMate needs an internet connection to load your travel records. Please reconnect and try again.</p>
+      <button onclick="location.reload()">Try again</button>
+    </main>
+  </body>
+</html>
